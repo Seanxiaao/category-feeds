@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Discord Engineering</title>
+    <link>https://discord.com/category/engineering</link>
+    <description>Generated from https://discord.com/category/engineering</description>
+    <lastBuildDate>Mon, 07 Dec 2026 09:02:18 +0000</lastBuildDate>
+    <item>
+      <title>Discord &lt;3 Linux: A Year of Upgrades</title>
+      <link>https://discord.com/blog/discord-linux-a-year-of-upgrades</link>
+      <guid isPermaLink="true">https://discord.com/blog/discord-linux-a-year-of-upgrades</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:18 +0000</pubDate>
+      <description>Discord on Linux got a glow-up: a new Rust updater, hardware encoding, Wayland screen share, Steam Deck support, and global keybinds. And we’re not done yet!</description>
+    </item>
+    <item>
+      <title>Modernizing the Video Playback Experience at Discord</title>
+      <link>https://discord.com/blog/modernizing-the-video-playback-experience-at-discord</link>
+      <guid isPermaLink="true">https://discord.com/blog/modernizing-the-video-playback-experience-at-discord</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:18 +0000</pubDate>
+      <description>This is the story of how we assessed and refactored two video players into one, cut the player code each product maintained by up to 94%, and swapped to the new player without disruption to any users.</description>
+    </item>
+    <item>
+      <title>General Availability of Mobile Platform Support Arrives in Discord Social SDK Version 1.10</title>
+      <link>https://discord.com/blog/mobile-platform-support-arrives-in-discord-social-sdk</link>
+      <guid isPermaLink="true">https://discord.com/blog/mobile-platform-support-arrives-in-discord-social-sdk</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:18 +0000</pubDate>
+      <description>Mobile support is now generally available in the Discord Social SDK, allowing developers to extend Discord's social experiences to iOS and Android.</description>
+    </item>
+    <item>
+      <title>Cost Attribution in Discord’s API</title>
+      <link>https://discord.com/blog/cost-attribution-in-discords-api</link>
+      <guid isPermaLink="true">https://discord.com/blog/cost-attribution-in-discords-api</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:18 +0000</pubDate>
+      <description>Discord's API spans 1700+ endpoints across hundreds of Kubernetes deployments. The challenge: tracking per-feature hosting costs without restructuring. Jim Benton helps explain how Discord tackled the situation.</description>
+    </item>
+    <item>
+      <title>Updated Requirements to How Apps Access Data in Servers</title>
+      <link>https://discord.com/blog/updated-requirements-to-how-apps-access-data-in-servers</link>
+      <guid isPermaLink="true">https://discord.com/blog/updated-requirements-to-how-apps-access-data-in-servers</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:18 +0000</pubDate>
+      <description>Discord is updating requirements to how apps access certain data within servers, changing the review threshold and requiring annual review. Here's what's changing and why.</description>
+    </item>
+    <item>
+      <title>How We Moved Discord Voice to the Edge</title>
+      <link>https://discord.com/blog/how-we-moved-discord-voice-to-the-edge</link>
+      <guid isPermaLink="true">https://discord.com/blog/how-we-moved-discord-voice-to-the-edge</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:18 +0000</pubDate>
+      <description>Moving Discord’s voice and video onto Cloudflare's edge network. Closer servers, lower ping in most regions, and a few real bugs getting there.</description>
+    </item>
+    <item>
+      <title>How Discord Automates ScyllaDB Clusters at Scale</title>
+      <link>https://discord.com/blog/how-discord-automates-scylladb-clusters-at-scale</link>
+      <guid isPermaLink="true">https://discord.com/blog/how-discord-automates-scylladb-clusters-at-scale</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:18 +0000</pubDate>
+      <description>You've been asked to stand up a brand-new database cluster, meaning a whole day of configuring dozens of nodes, validating replication, wiring up dual-write pipelines… what if this whole ordeal took less than two hours? This is how we got ourselves into this exact mess, and how we made our way out of it.</description>
+    </item>
+    <item>
+      <title>You’ve Got (Too Much) Mail: Behind the Scenes of the 3/25/26 Voice Outage</title>
+      <link>https://discord.com/blog/behind-the-scenes-of-the-3-25-26-voice-outage</link>
+      <guid isPermaLink="true">https://discord.com/blog/behind-the-scenes-of-the-3-25-26-voice-outage</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:18 +0000</pubDate>
+      <description>On March 25th, voice and video on Discord suffered major degradation beginning at 12:13 PDT, lasting a little over three hours. Learn how the issue originated, how it affected systems across Discord, how we recovered, and how we’re preventing the same problem from reoccurring.</description>
+    </item>
+    <item>
+      <title>Measure Less to Learn More: Using Fewer, Higher-quality Metrics to Capture What Matters</title>
+      <link>https://discord.com/blog/measure-less-to-learn-more-using-fewer-higher-quality-metrics-to-capture-what-matters</link>
+      <guid isPermaLink="true">https://discord.com/blog/measure-less-to-learn-more-using-fewer-higher-quality-metrics-to-capture-what-matters</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:18 +0000</pubDate>
+      <description>Too many experiment metrics can make meaningful changes harder to detect. Learn how Discord used simulations and Principal Component Analysis to maximize signal and reduce noise.</description>
+    </item>
+    <item>
+      <title>You’re Now Discord Official: Developers, Claim Your Game and Verify Your Server</title>
+      <link>https://discord.com/blog/claim-your-game</link>
+      <guid isPermaLink="true">https://discord.com/blog/claim-your-game</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:18 +0000</pubDate>
+      <description>Developers can now claim and customize their game’s profiles on Discord. Curate your game’s presence on the platform to help people discover more about your game, and get your server verified in the process! Read on to see how it works.</description>
+    </item>
+  </channel>
+</rss>

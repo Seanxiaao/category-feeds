@@ -1,0 +1,105 @@
+{
+  "seen": [
+    "https://stripe.dev/blog/transcending-borders-stripes-global-money-management-platform",
+    "https://stripe.dev/blog/claimable-sandboxes-frictionless-stripe-accounts-for-agents",
+    "https://stripe.dev/blog/scaling-radar-fighting-fraud-with-agent-assisted-machine-learning",
+    "https://stripe.dev/blog/stripes-payment-method-factory-orchestrating-agents-for-repeated-custom-integrations",
+    "https://stripe.dev/blog/how-stripe-is-designing-checkout-for-ai-agents",
+    "https://stripe.dev/blog/harbor-stripes-ai-assisted-prototyping-tool",
+    "https://stripe.dev/blog/building-a-data-plane-from-scratch-stripes-own-high-performance-distributed-proxy",
+    "https://stripe.dev/blog/meet-stripes-knowledge-ai-platform",
+    "https://stripe.dev/blog/how-stripe-uses-graph-search-and-state-machines-to-auto-remediate-a-global-database-fleet",
+    "https://stripe.dev/blog/extending-stripes-network-with-stablecoins",
+    "https://stripe.dev/blog/how-api-changes-flow-into-stripes-developer-products",
+    "https://stripe.dev/blog/modern-java-at-stripe-language-upgrades-as-a-service",
+    "https://stripe.dev/blog/formatting-an-entire-25-million-line-codebase-overnight-the-rubyfmt-story",
+    "https://stripe.dev/blog/how-we-built-stripe-credits-a-programmable-auditable-way-to-pay-your-stripe-fees",
+    "https://stripe.dev/blog/selective-test-execution-at-stripe-fast-ci-for-a-50m-line-ruby-monorepo",
+    "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+    "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
+    "https://stripe.dev/blog/how-we-built-it-real-time-analytics-for-stripe-billing",
+    "https://stripe.dev/blog/how-we-built-it-jurisdiction-resolution-for-stripe-tax",
+    "https://stripe.dev/blog/how-stripes-document-databases-supported-99.999-uptime-with-zero-downtime-data-migrations",
+    "https://stripe.dev/blog/test-clocks-how-we-made-it-easier-to-test-stripe-billing-integrations",
+    "https://stripe.dev/blog/shepherd-how-stripe-adapted-chronon-to-scale-ml-feature-development",
+    "https://stripe.dev/blog/ledger-stripe-system-for-tracking-and-validating-money-movement",
+    "https://stripe.dev/blog/how-we-built-it-stripe-radar",
+    "https://stripe.dev/blog/markdoc",
+    "https://stripe.dev/blog/migrating-to-typescript",
+    "https://stripe.dev/blog/fast-secure-builds-choose-two",
+    "https://stripe.dev/blog/sorbet-stripes-type-checker-for-ruby",
+    "https://stripe.dev/blog/payment-api-design"
+  ],
+  "items": [
+    {
+      "url": "https://stripe.dev/blog/transcending-borders-stripes-global-money-management-platform",
+      "title": "Transcending Borders: Stripe’s Global Money Management Platform",
+      "description": "How Stripe engineers built programmable economic infrastructure to abstract away the complexity of the global financial ecosystem.",
+      "published": null,
+      "first_seen": "2026-12-07T09:02:18+00:00"
+    },
+    {
+      "url": "https://stripe.dev/blog/claimable-sandboxes-frictionless-stripe-accounts-for-agents",
+      "title": "Claimable sandboxes: Frictionless Stripe accounts for agents",
+      "description": "Claimable sandboxes are a primitive that unblocks agents to build and test Stripe integrations without having to sign up. Learn how they work and how we navigated security, latency, cost, and UX tradeoffs.",
+      "published": null,
+      "first_seen": "2026-12-07T09:02:18+00:00"
+    },
+    {
+      "url": "https://stripe.dev/blog/scaling-radar-fighting-fraud-with-agent-assisted-machine-learning",
+      "title": "Scaling Radar: Fighting fraud with agent-assisted machine learning",
+      "description": "How Stripe scaled fraud detection and improved it with rapid agent-assisted experimentation for the Radar product.",
+      "published": null,
+      "first_seen": "2026-12-07T09:02:18+00:00"
+    },
+    {
+      "url": "https://stripe.dev/blog/stripes-payment-method-factory-orchestrating-agents-for-repeated-custom-integrations",
+      "title": "Stripe’s Payment Method Factory: Orchestrating agents for repeated, custom integrations",
+      "description": "Stripe built an agentic payment method factory from over 100 reusable prompts, hardened by agents observing implementation runs, and kept them current by feeding back each run's learnings.",
+      "published": null,
+      "first_seen": "2026-12-07T09:02:18+00:00"
+    },
+    {
+      "url": "https://stripe.dev/blog/how-stripe-is-designing-checkout-for-ai-agents",
+      "title": "How Stripe is designing Checkout for AI agents",
+      "description": "How Stripe used WebMCP to accelerate agent purchases from the browser.",
+      "published": null,
+      "first_seen": "2026-12-07T09:02:18+00:00"
+    },
+    {
+      "url": "https://stripe.dev/blog/harbor-stripes-ai-assisted-prototyping-tool",
+      "title": "Harbor: Stripe’s AI-assisted prototyping tool",
+      "description": "Harbor is the internal tool Stripe teams use to prototype with an AI agent. This post covers how it compiles prototypes in the browser, how the agent inspects its own work, and how comments stay anchored when the page is rewritten.",
+      "published": null,
+      "first_seen": "2026-12-07T09:02:18+00:00"
+    },
+    {
+      "url": "https://stripe.dev/blog/building-a-data-plane-from-scratch-stripes-own-high-performance-distributed-proxy",
+      "title": "Building a data plane from scratch: Stripe’s own high-performance distributed proxy",
+      "description": "To minimize failed payments for our users, Stripe targets 99.9995% reliability.  As traffic grew beyond 1.6% of global GDP, this put intense strain on the service mesh.  This is the story of the infrastructure team replacing Envoy, a popular solution, with an alternative architecture.",
+      "published": null,
+      "first_seen": "2026-12-07T09:02:18+00:00"
+    },
+    {
+      "url": "https://stripe.dev/blog/meet-stripes-knowledge-ai-platform",
+      "title": "Meet Stripe's Knowledge AI Platform",
+      "description": "Stripe's Knowledge AI Platform is our versatile AI agent platform built to handle diverse non-coding knowledge work, from quick queries to complex, multi-day projects. By connecting employees to over 1,000 internal tools and skills, it enables secure, enterprise-scale productivity across the organization.",
+      "published": null,
+      "first_seen": "2026-12-07T09:02:18+00:00"
+    },
+    {
+      "url": "https://stripe.dev/blog/how-stripe-uses-graph-search-and-state-machines-to-auto-remediate-a-global-database-fleet",
+      "title": "How Stripe uses graph search and state machines to auto-remediate a global database fleet",
+      "description": "Discover how we modeled our MongoDB infrastructure as a traversable graph and then use pathfinding algorithms to dynamically compute and execute recovery plans. This automated approach reduced pager volume by 30% (~200 pages/year), eliminated 12 days of unhealthy shard states annually, and supports new shard layouts with zero manual effort.",
+      "published": null,
+      "first_seen": "2026-12-07T09:02:18+00:00"
+    },
+    {
+      "url": "https://stripe.dev/blog/extending-stripes-network-with-stablecoins",
+      "title": "Extending Stripe’s network with stablecoins",
+      "description": "Most of the world's money still moves in batches. A wire submitted at 2pm might settle by end of day, if you made the cutoff. ACH takes one to three business days. Cross-border payments touch correspondent banks, each adding lag and a fee. Stripe has spent over a decade building the Global Payments and Treasury Network (GPTN), a programmable infrastructure for global money movement that batches transfers to reduce cost, nets opposing flows to minimize actual cash moved, and routes through the optimal path between accounts. Under the hood, it's a graph with accounts as nodes, and payment rails as edges.",
+      "published": null,
+      "first_seen": "2026-12-07T09:02:18+00:00"
+    }
+  ]
+}

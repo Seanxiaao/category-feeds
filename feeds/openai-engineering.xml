@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>OpenAI Engineering</title>
+    <link>https://openai.com/news/engineering/</link>
+    <description>Generated from https://openai.com/news/engineering/</description>
+    <lastBuildDate>Mon, 07 Dec 2026 09:02:18 +0000</lastBuildDate>
+    <item>
+      <title>How OpenAI’s Performance Factory keeps ChatGPT fast</title>
+      <link>https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast</link>
+      <guid isPermaLink="true">https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast</guid>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+      <description>Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.</description>
+    </item>
+    <item>
+      <title>Inside the Codex sandbox</title>
+      <link>https://openai.com/index/inside-the-codex-sandbox</link>
+      <guid isPermaLink="true">https://openai.com/index/inside-the-codex-sandbox</guid>
+      <pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+      <description>See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.</description>
+    </item>
+    <item>
+      <title>Scaling Git at OpenAI</title>
+      <link>https://openai.com/index/scaling-git-at-openai</link>
+      <guid isPermaLink="true">https://openai.com/index/scaling-git-at-openai</guid>
+      <pubDate>Mon, 02 Nov 2026 15:30:00 +0000</pubDate>
+      <description>How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.</description>
+    </item>
+    <item>
+      <title>Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)</title>
+      <link>https://openai.com/index/scaling-storage-one-billion-users-part-two</link>
+      <guid isPermaLink="true">https://openai.com/index/scaling-storage-one-billion-users-part-two</guid>
+      <pubDate>Fri, 23 Oct 2026 17:00:00 +0000</pubDate>
+      <description>Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.</description>
+    </item>
+    <item>
+      <title>How we built ChatGPT’s novel ad stack for user trust and relevance</title>
+      <link>https://openai.com/index/building-chatgpt-ad-stack</link>
+      <guid isPermaLink="true">https://openai.com/index/building-chatgpt-ad-stack</guid>
+      <pubDate>Wed, 21 Oct 2026 07:00:00 +0000</pubDate>
+      <description>Learn how OpenAI built ChatGPT’s LLM-powered ad stack to understand conversational intent, keep ads separate from answers, and deliver relevant ads at scale.</description>
+    </item>
+    <item>
+      <title>Rapidly scaling online storage to serve over 1 billion ChatGPT users</title>
+      <link>https://openai.com/index/scaling-storage-one-billion-users-part-one</link>
+      <guid isPermaLink="true">https://openai.com/index/scaling-storage-one-billion-users-part-one</guid>
+      <pubDate>Fri, 11 Sep 2026 10:00:00 +0000</pubDate>
+      <description>Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second.</description>
+    </item>
+    <item>
+      <title>Jalapeño’s first results show industry-leading speed and efficiency in AI inference</title>
+      <link>https://openai.com/index/jalapeno-first-results</link>
+      <guid isPermaLink="true">https://openai.com/index/jalapeno-first-results</guid>
+      <pubDate>Tue, 25 Aug 2026 07:00:00 +0000</pubDate>
+      <description>Jalapeño is a custom inference chip from OpenAI that delivers faster, more power-efficient AI inference, with higher throughput and lower latency for modern models.</description>
+    </item>
+    <item>
+      <title>How we built a realtime system for responsive voice AI in six months</title>
+      <link>https://openai.com/index/continuous-voice-interaction-with-gpt-live</link>
+      <guid isPermaLink="true">https://openai.com/index/continuous-voice-interaction-with-gpt-live</guid>
+      <pubDate>Mon, 03 Aug 2026 07:00:00 +0000</pubDate>
+      <description>GPT-Live enables continuous voice interaction with AI, using a turnless speech model and low-latency architecture for faster, more natural conversations.</description>
+    </item>
+    <item>
+      <title>How GPT-5.6 fuses frontier intelligence with frontier efficiency</title>
+      <link>https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency</link>
+      <guid isPermaLink="true">https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency</guid>
+      <pubDate>Wed, 29 Jul 2026 00:00:00 +0000</pubDate>
+      <description>GPT-5.6 improves AI efficiency across models, inference, and agentic workflows, helping deliver more useful intelligence per dollar.</description>
+    </item>
+    <item>
+      <title>Core dump epidemiology: fixing an 18-year-old bug</title>
+      <link>https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug</link>
+      <guid isPermaLink="true">https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug</guid>
+      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI engineers used large-scale core dump analysis to debug rare infrastructure crashes, uncovering both a hardware fault and a long-standing software bug.</description>
+    </item>
+    <item>
+      <title>Building self-improving tax agents with Codex</title>
+      <link>https://openai.com/index/building-self-improving-tax-agents-with-codex</link>
+      <guid isPermaLink="true">https://openai.com/index/building-self-improving-tax-agents-with-codex</guid>
+      <pubDate>Wed, 27 May 2026 07:00:00 +0000</pubDate>
+      <description>See how OpenAI, Thrive, and Crete built a self-improving tax agent with Codex, automating filings, improving accuracy, and accelerating workflows.</description>
+    </item>
+    <item>
+      <title>Building a safe, effective sandbox to enable Codex on Windows</title>
+      <link>https://openai.com/index/building-codex-windows-sandbox</link>
+      <guid isPermaLink="true">https://openai.com/index/building-codex-windows-sandbox</guid>
+      <pubDate>Wed, 13 May 2026 11:00:00 +0000</pubDate>
+      <description>Learn how OpenAI built a safe, effective sandbox to enable Codex on Windows with controlled file access and network limits.</description>
+    </item>
+    <item>
+      <title>Unlocking large scale AI training networks with MRC (Multipath Reliable Connection)</title>
+      <link>https://openai.com/index/mrc-supercomputer-networking</link>
+      <guid isPermaLink="true">https://openai.com/index/mrc-supercomputer-networking</guid>
+      <pubDate>Tue, 05 May 2026 10:00:00 +0000</pubDate>
+      <description>OpenAI introduces MRC (Multipath Reliable Connection), a new supercomputer networking protocol released via OCP to improve resilience and performance in large-scale AI training clusters.</description>
+    </item>
+    <item>
+      <title>How OpenAI delivers low-latency voice AI at scale</title>
+      <link>https://openai.com/index/delivering-low-latency-voice-ai-at-scale</link>
+      <guid isPermaLink="true">https://openai.com/index/delivering-low-latency-voice-ai-at-scale</guid>
+      <pubDate>Mon, 04 May 2026 00:00:00 +0000</pubDate>
+      <description>How OpenAI rebuilt its WebRTC stack to power real-time Voice AI with low latency, global scale, and seamless conversational turn-taking.</description>
+    </item>
+    <item>
+      <title>An open-source spec for orchestration: Symphony</title>
+      <link>https://openai.com/index/open-source-codex-orchestration-symphony</link>
+      <guid isPermaLink="true">https://openai.com/index/open-source-codex-orchestration-symphony</guid>
+      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
+      <description>Learn how Symphony, an open-source spec for Codex orchestration, turns issue trackers into always-on agent systems—boosting engineering output and reducing context switching.</description>
+    </item>
+    <item>
+      <title>Speeding up agentic workflows with WebSockets in the Responses API</title>
+      <link>https://openai.com/index/speeding-up-agentic-workflows-with-websockets</link>
+      <guid isPermaLink="true">https://openai.com/index/speeding-up-agentic-workflows-with-websockets</guid>
+      <pubDate>Wed, 22 Apr 2026 10:00:00 +0000</pubDate>
+      <description>A deep dive into the Codex agent loop, showing how WebSockets and connection-scoped caching reduced API overhead and improved model latency.</description>
+    </item>
+    <item>
+      <title>From model to agent: Equipping the Responses API with a computer environment</title>
+      <link>https://openai.com/index/equip-responses-api-computer-environment</link>
+      <guid isPermaLink="true">https://openai.com/index/equip-responses-api-computer-environment</guid>
+      <pubDate>Wed, 11 Mar 2026 11:00:00 +0000</pubDate>
+      <description>How OpenAI built an agent runtime using the Responses API, shell tool, and hosted containers to run secure, scalable agents with files, tools, and state.</description>
+    </item>
+    <item>
+      <title>Beyond rate limits: scaling access to Codex and Sora</title>
+      <link>https://openai.com/index/beyond-rate-limits</link>
+      <guid isPermaLink="true">https://openai.com/index/beyond-rate-limits</guid>
+      <pubDate>Fri, 13 Feb 2026 09:00:00 +0000</pubDate>
+      <description>How OpenAI built a real-time access system combining rate limits, usage tracking, and credits to power continuous access to Sora and Codex.</description>
+    </item>
+    <item>
+      <title>Harness engineering: leveraging Codex in an agent-first world</title>
+      <link>https://openai.com/index/harness-engineering</link>
+      <guid isPermaLink="true">https://openai.com/index/harness-engineering</guid>
+      <pubDate>Wed, 11 Feb 2026 09:00:00 +0000</pubDate>
+      <description>By Ryan Lopopolo, Member of the Technical Staff</description>
+    </item>
+    <item>
+      <title>Unlocking the Codex harness: how we built the App Server</title>
+      <link>https://openai.com/index/unlocking-the-codex-harness</link>
+      <guid isPermaLink="true">https://openai.com/index/unlocking-the-codex-harness</guid>
+      <pubDate>Wed, 04 Feb 2026 13:00:00 +0000</pubDate>
+      <description>Learn how to embed the Codex agent using the Codex App Server, a bidirectional JSON-RPC API powering streaming progress, tool use, approvals, and diffs.</description>
+    </item>
+    <item>
+      <title>Inside OpenAI’s in-house data agent</title>
+      <link>https://openai.com/index/inside-our-in-house-data-agent</link>
+      <guid isPermaLink="true">https://openai.com/index/inside-our-in-house-data-agent</guid>
+      <pubDate>Thu, 29 Jan 2026 10:00:00 +0000</pubDate>
+      <description>How OpenAI built an in-house AI data agent that uses GPT-5, Codex, and memory to reason over massive datasets and deliver reliable insights in minutes.</description>
+    </item>
+    <item>
+      <title>Unrolling the Codex agent loop</title>
+      <link>https://openai.com/index/unrolling-the-codex-agent-loop</link>
+      <guid isPermaLink="true">https://openai.com/index/unrolling-the-codex-agent-loop</guid>
+      <pubDate>Fri, 23 Jan 2026 12:00:00 +0000</pubDate>
+      <description>A technical deep dive into the Codex agent loop, explaining how Codex CLI orchestrates models, tools, prompts, and performance using the Responses API.</description>
+    </item>
+    <item>
+      <title>Scaling PostgreSQL to power 800 million ChatGPT users</title>
+      <link>https://openai.com/index/scaling-postgresql</link>
+      <guid isPermaLink="true">https://openai.com/index/scaling-postgresql</guid>
+      <pubDate>Thu, 22 Jan 2026 12:00:00 +0000</pubDate>
+      <description>An inside look at how OpenAI scaled PostgreSQL to millions of queries per second using replicas, caching, rate limiting, and workload isolation.</description>
+    </item>
+    <item>
+      <title>How We Used Codex to Ship Sora for Android in 28 Days</title>
+      <link>https://openai.com/index/shipping-sora-for-android-with-codex</link>
+      <guid isPermaLink="true">https://openai.com/index/shipping-sora-for-android-with-codex</guid>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0000</pubDate>
+      <description>OpenAI shipped Sora for Android in 28 days using Codex. AI-assisted planning, translation, and parallel coding workflows helped a nimble team deliver rapid, reliable development.</description>
+    </item>
+    <item>
+      <title>How we built OWL, the new architecture behind our ChatGPT-based browser, Atlas</title>
+      <link>https://openai.com/index/building-chatgpt-atlas</link>
+      <guid isPermaLink="true">https://openai.com/index/building-chatgpt-atlas</guid>
+      <pubDate>Thu, 30 Oct 2025 00:00:00 +0000</pubDate>
+      <description>A deep dive into OWL, the new architecture powering ChatGPT Atlas—decoupling Chromium, enabling fast startup, rich UI, and agentic browsing with ChatGPT.</description>
+    </item>
+  </channel>
+</rss>
