@@ -1,0 +1,22 @@
+[
+  {
+    "id": "discord-engineering",
+    "title": "Discord Engineering",
+    "listing_url": "https://discord.com/category/engineering",
+    "link_pattern": "^https://discord\\.com/blog/[a-z0-9][a-z0-9.-]*$"
+  },
+  {
+    "id": "stripe-dev-engineering",
+    "title": "Stripe Dev Blog - Engineering",
+    "listing_url": "https://stripe.dev/blog/topic/engineering",
+    "link_pattern": "^https://stripe\\.dev/blog/(?!topic/|page/|tag/)[a-z0-9][a-z0-9.-]*$"
+  },
+  {
+    "id": "openai-engineering",
+    "type": "feed_category",
+    "title": "OpenAI Engineering",
+    "listing_url": "https://openai.com/news/engineering/",
+    "feed_url": "https://openai.com/news/rss.xml",
+    "categories": ["Engineering"]
+  }
+]
