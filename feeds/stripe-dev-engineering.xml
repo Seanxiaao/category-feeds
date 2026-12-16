@@ -4,7 +4,14 @@
     <title>Stripe Dev Blog - Engineering</title>
     <link>https://stripe.dev/blog/topic/engineering</link>
     <description>Generated from https://stripe.dev/blog/topic/engineering</description>
-    <lastBuildDate>Tue, 15 Dec 2026 11:24:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:57:59 +0000</lastBuildDate>
+    <item>
+      <title>Database Mirroring: How Stripe tests database changes with production traffic</title>
+      <link>https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic</link>
+      <guid isPermaLink="true">https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic</guid>
+      <pubDate>Wed, 16 Dec 2026 06:57:59 +0000</pubDate>
+      <description>How Stripe mirrors production database traffic to rigorously test MongoDB changes.</description>
+    </item>
     <item>
       <title>Transcending Borders: Stripe’s Global Money Management Platform</title>
       <link>https://stripe.dev/blog/transcending-borders-stripes-global-money-management-platform</link>

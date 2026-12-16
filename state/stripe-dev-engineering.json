@@ -28,9 +28,17 @@
     "https://stripe.dev/blog/migrating-to-typescript",
     "https://stripe.dev/blog/fast-secure-builds-choose-two",
     "https://stripe.dev/blog/sorbet-stripes-type-checker-for-ruby",
-    "https://stripe.dev/blog/payment-api-design"
+    "https://stripe.dev/blog/payment-api-design",
+    "https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic"
   ],
   "items": [
+    {
+      "url": "https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic",
+      "title": "Database Mirroring: How Stripe tests database changes with production traffic",
+      "description": "How Stripe mirrors production database traffic to rigorously test MongoDB changes.",
+      "published": null,
+      "first_seen": "2026-12-16T06:57:59+00:00"
+    },
     {
       "url": "https://stripe.dev/blog/transcending-borders-stripes-global-money-management-platform",
       "title": "Transcending Borders: Stripe’s Global Money Management Platform",
