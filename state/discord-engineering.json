@@ -83,9 +83,17 @@
     "https://discord.com/blog/how-discord-stores-billions-of-messages",
     "https://discord.com/blog/how-discord-handles-push-request-bursts-of-over-a-million-per-minute-with-elixirs-genstage",
     "https://discord.com/blog/we-care-about-your-voice-engineering-special",
-    "https://discord.com/blog/using-react-native-one-year-later"
+    "https://discord.com/blog/using-react-native-one-year-later",
+    "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong"
   ],
   "items": [
+    {
+      "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+      "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+      "description": "Not all traffic is equal. Here's how Discord tags every request with a tier and uses tier-aware circuit breakers to shed typing events before chat ever feels it.",
+      "published": null,
+      "first_seen": "2026-12-18T18:51:37+00:00"
+    },
     {
       "url": "https://discord.com/blog/discord-linux-a-year-of-upgrades",
       "title": "Discord <3 Linux: A Year of Upgrades",

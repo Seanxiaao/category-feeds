@@ -4,7 +4,14 @@
     <title>OpenAI Engineering</title>
     <link>https://openai.com/news/engineering/</link>
     <description>Generated from https://openai.com/news/engineering/</description>
-    <lastBuildDate>Thu, 17 Dec 2026 18:59:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:51:37 +0000</lastBuildDate>
+    <item>
+      <title>How we built Intelligent UI in ChatGPT</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>How OpenAI’s Performance Factory keeps ChatGPT fast</title>
       <link>https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast</link>
